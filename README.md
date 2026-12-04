@@ -2,6 +2,11 @@
 
 Guide / Mentor: **Karunakar Eede**
 
+**Live demo: https://smart-warehouse-sooty.vercel.app**
+
+The live demo runs on Vercel with sample data. Changes you make there are temporary and go back
+to the sample data from time to time.
+
 A full web version of the project: the frontend (website), the backend (REST API with
 Service + DAO layers, OOP) and the database (Supabase PostgreSQL, or SQLite for quick local runs)
 are connected end to end. Every table and feature from the project document is included.
