@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+backend/warehouse.db
+backend/.env
+backend/ai_settings.json
+.venv/
+server.log
+tests/results.json
+CLAUDE.md
+PROJECT_HANDOFF.md
+ALL_CODE.md

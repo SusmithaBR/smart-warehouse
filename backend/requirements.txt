@@ -1,0 +1,5 @@
+Flask>=3.0
+numpy>=1.24
+scikit-learn>=1.3      # AI engine (demand forecasting)
+psycopg2-binary>=2.9   # PostgreSQL / Supabase driver
+gunicorn>=22.0         # production web server (used on Render)

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Warehouse & Supply Chain Management System</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f766e'/%3E%3Ctext x='16' y='21' font-size='13' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3ESW%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-mark">SW</div>
+      <div>
+        <div class="brand-title">Smart Warehouse</div>
+        <div class="brand-sub">Supply Chain Management</div>
+      </div>
+    </div>
+    <nav id="nav">
+      <div class="nav-label">Overview</div>
+      <a href="#/dashboard" data-view="dashboard"><span class="ico">▦</span>Dashboard</a>
+      <div class="nav-label">Catalogue & Stock</div>
+      <a href="#/products" data-view="products"><span class="ico">◧</span>Products</a>
+      <a href="#/warehouses" data-view="warehouses"><span class="ico">⌂</span>Warehouses</a>
+      <a href="#/inventory" data-view="inventory"><span class="ico">☰</span>Inventory<span class="nav-badge" id="lowBadge"></span></a>
+      <div class="nav-label">Procurement</div>
+      <a href="#/suppliers" data-view="suppliers"><span class="ico">⛟</span>Suppliers</a>
+      <a href="#/purchase-orders" data-view="purchase-orders"><span class="ico">⎘</span>Purchase Orders</a>
+      <div class="nav-label">Sales</div>
+      <a href="#/customers" data-view="customers"><span class="ico">☺</span>Customers</a>
+      <a href="#/orders" data-view="orders"><span class="ico">⇄</span>Customer Orders</a>
+      <a href="#/payments" data-view="payments"><span class="ico">₹</span>Payments</a>
+      <div class="nav-label">Insights</div>
+      <a href="#/ai" data-view="ai"><span class="ico">✦</span>AI Insights<span class="nav-badge ai" id="aiBadge"></span></a>
+      <a href="#/reports" data-view="reports"><span class="ico">▤</span>Reports & Analytics</a>
+    </nav>
+    <div class="tier-box">
+      <div class="tier"><b>Presentation</b> HTML · CSS · JS</div>
+      <div class="tier"><b>Application</b> Flask REST API</div>
+      <div class="tier"><b>AI engine</b> scikit-learn</div>
+      <div class="tier"><b>Data</b> <span id="dbEngine">…</span></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+      <div>
+        <h1 id="pageTitle">Dashboard</h1>
+        <div class="page-sub" id="pageSub"></div>
+      </div>
+      <div class="topbar-actions" id="pageActions"></div>
+    </header>
+    <section id="view" class="view"></section>
+  </main>
+
+  <div class="modal-backdrop" id="modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="modal-head">
+        <h2 id="modalTitle"></h2>
+        <button class="icon-btn" data-close aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+  <div class="toasts" id="toasts"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
